@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Deployment | Eagle Eye Elite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #e2b742; --dark: #050a18; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--dark); color: white; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .input-field { background: #0a1226; border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease; color: white; }
+        .input-field:focus { border-color: var(--gold); outline: none; box-shadow: 0 0 15px rgba(226, 183, 66, 0.1); }
+        select option { background: #0a1226; color: white; }
+        .step-number { -webkit-text-stroke: 1px rgba(226, 183, 66, 0.3); color: transparent; font-size: 4rem; font-weight: 900; line-height: 1; }
+        .section-divider {
+            border: 0;
+            height: 1px;
+            background-image: linear-gradient(to right, rgba(226, 183, 66, 0), rgba(226, 183, 66, 0.4), rgba(226, 183, 66, 0));
+            margin: 0 auto;
+            width: 90%;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="flex items-center justify-between px-6 md:px-12 py-5 sticky top-0 z-50 bg-[#050a18]/80 backdrop-blur-md border-b border-white/5">
+        <div class="flex items-center gap-3">
+            <div class="bg-[#e2b742] p-1.5 rounded-sm shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#050a18" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg md:text-xl leading-none tracking-widest uppercase">Eagle Eye</h1>
+                <p class="text-[8px] md:text-[9px] tracking-[0.3em] text-gray-400 font-semibold uppercase">Security Services</p>
+            </div>
+        </div>
+        <a href="Contact.html" class="text-[10px] tracking-[0.2em] font-bold text-gray-400 hover:text-[#e2b742] transition-colors">BACK TO CONTACT</a>
+    </nav>
+
+    <header class="pt-16 pb-12 px-6 text-center max-w-4xl mx-auto">
+        <h2 class="text-4xl md:text-6xl font-black tracking-tighter uppercase mb-4">Request <span class="text-[#e2b742]">Deployment</span></h2>
+        <p class="text-gray-400 text-sm md:text-base tracking-wide uppercase font-medium">Confidential Operational Assessment & Pricing</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 pb-24">
+        <form class="space-y-12">
+            
+            <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                <div class="md:col-span-4">
+                    <span class="step-number">01</span>
+                    <h3 class="text-xl font-bold uppercase tracking-tight">Client Intelligence</h3>
+                    <p class="text-gray-500 text-xs mt-2 uppercase tracking-widest leading-relaxed">Basic information regarding the requesting entity.</p>
+                </div>
+                <div class="md:col-span-8 glass p-8 rounded-2xl grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Contact Person</label>
+                        <input type="text" placeholder="Full Legal Name" class="input-field w-full px-5 py-3 rounded-lg text-sm">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Organization</label>
+                        <input type="text" placeholder="Company/Private Office" class="input-field w-full px-5 py-3 rounded-lg text-sm">
+                    </div>
+                    <div class="space-y-2 md:col-span-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Secure Email</label>
+                        <input type="email" placeholder="communications@domain.com" class="input-field w-full px-5 py-3 rounded-lg text-sm">
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                <div class="md:col-span-4">
+                    <span class="step-number">02</span>
+                    <h3 class="text-xl font-bold uppercase tracking-tight">Operation Scope</h3>
+                    <p class="text-gray-500 text-xs mt-2 uppercase tracking-widest leading-relaxed">Select the required safety framework for your situation.</p>
+                </div>
+                <div class="md:col-span-8 glass p-8 rounded-2xl space-y-6">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Service Category</label>
+                        <div class="relative group">
+                            <select class="input-field w-full px-5 py-3 rounded-lg text-sm appearance-none cursor-pointer">
+                                <option>Executive/VIP Protection</option>
+                                <option>Asset Transport & Logistics</option>
+                                <option>Intelligence & Risk Analysis</option>
+                                <option>On-Site Facility Security</option>
+                                <option>Cyber/Technical Surveillance</option>
+                            </select>
+                            <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none text-[#e2b742]">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Threat Level</label>
+                            <select class="input-field w-full px-5 py-3 rounded-lg text-sm appearance-none cursor-pointer">
+                                <option>Standard / Low</option>
+                                <option>Elevated / Visible</option>
+                                <option>High Threat / Immediate</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Deployment Type</label>
+                            <select class="input-field w-full px-5 py-3 rounded-lg text-sm appearance-none cursor-pointer">
+                                <option>Temporary / Single Event</option>
+                                <option>Recurring Contract</option>
+                                <option>Permanent 24/7 Presence</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                <div class="md:col-span-4">
+                    <span class="step-number">03</span>
+                    <h3 class="text-xl font-bold uppercase tracking-tight">Logistics</h3>
+                    <p class="text-gray-500 text-xs mt-2 uppercase tracking-widest leading-relaxed">Operational timeline and geographic focus.</p>
+                </div>
+                <div class="md:col-span-8 glass p-8 rounded-2xl space-y-6">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Primary Location</label>
+                        <input type="text" placeholder="City, Country" class="input-field w-full px-5 py-3 rounded-lg text-sm">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-gray-500">Additional Instructions</label>
+                        <textarea rows="4" placeholder="Mention specific protocols, non-disclosure requirements, or equipment needs..." class="input-field w-full px-5 py-3 rounded-lg text-sm"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="group relative w-full bg-[#e2b742] text-[#050a18] py-5 rounded-lg font-black tracking-[0.3em] uppercase text-xs overflow-hidden transition-all hover:bg-white active:scale-95">
+                        <span class="relative z-10">Transmit Proposal Request</span>
+                        <div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                    </button>
+                    <p class="text-[9px] text-center text-gray-600 uppercase tracking-widest">By transmitting, you agree to our confidential handling protocols.</p>
+                </div>
+            </section>
+
+        </form>
+    </main>
+
+    <hr class="section-divider">
+
+    <footer class="py-8 border-t border-white/5 text-center bg-black/20">
+        <p class="text-gray-600 text-[10px] tracking-[0.4em] uppercase font-bold">© 2026 Eagle Eye Security. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
